@@ -1,0 +1,13 @@
+{
+  "id": "com.user.java.termux.lsp",
+  "name": "Java LSP (Termux)",
+  "main": "main.js",
+  "version": "0.2.0-beta",
+  "readme": "readme.md",
+  "icon": "icon.png",
+  "files": [],
+  "author": {
+    "name": "KDS"
+  },
+  "source": "content://com.android.providers.downloads.documents/document/2749"
+}
