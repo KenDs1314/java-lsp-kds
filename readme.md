@@ -21,8 +21,15 @@ wget https://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar
 tar -xzf jdt-language-server-latest.tar.gz
 ```
 
-3. Copia la carpeta `termux/` del ZIP dentro de `~`, por ejemplo como `~/puente`.
-4. En Acode, instala el ZIP del plugin desde Plugins, opción de instalar desde archivo local.
+3. Descarga el puente desde GitHub:
+
+```bash
+pkg install git
+git clone https://github.com/KenDs1314/java-lsp-kds
+cp -r java-lsp-kds/termux ~/puente
+```
+
+4. Instala el plugin desde la tienda de Acode.
 
 La primera vez, `start.sh` instala la librería `ws` (requiere internet).
 

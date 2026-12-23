@@ -1,6 +1,6 @@
 // Escrito por KDS
 (function () {
-  var PLUGIN_ID = "com.user.java.termux.lsp";
+  var PLUGIN_ID = "com.kds.java.termux.lsp";
   var SERVER_ID = "jdtls-termux";
   var RUNTIME_ID = "termux-ws";
   var DEFAULT_WS_URL = "ws://127.0.0.1:2087/";

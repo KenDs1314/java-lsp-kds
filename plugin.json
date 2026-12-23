@@ -1,13 +1,17 @@
 {
-  "id": "com.user.java.termux.lsp",
+  "id": "com.kds.java.termux.lsp",
   "name": "Java LSP (Termux)",
   "main": "main.js",
   "version": "0.2.0-beta",
   "readme": "readme.md",
   "icon": "icon.png",
-  "files": [],
+  "files": [
+    "termux/bridge.js",
+    "termux/start.sh",
+    "termux/puente.java"
+  ],
   "author": {
     "name": "KDS"
   },
-  "source": "content://com.android.providers.downloads.documents/document/2749"
+  "changelogs": "changelogs.md"
 }
