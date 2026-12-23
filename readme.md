@@ -1,7 +1,5 @@
 # Java LSP (Termux): puente para Acode
 
-**Escrito por KDS**
-
 Conecta Acode con jdtls en Termux (autocompletado) y compila y ejecuta Java.
 
 Pensado para **Java 25**. Comprueba la versión con `java -version` y `javac -version`.
@@ -60,4 +58,4 @@ bash start.sh
 - `puente.java`: versión alternativa, solo autocompletado. No se usa con `start.sh`.
 
 ---
-© KDS
+
