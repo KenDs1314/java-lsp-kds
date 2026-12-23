@@ -64,5 +64,3 @@ bash start.sh
 - `start.sh`: arranca `bridge.js`.
 - `puente.java`: versión alternativa, solo autocompletado. No se usa con `start.sh`.
 
----
-

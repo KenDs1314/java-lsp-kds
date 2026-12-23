@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-// Escrito por KDS
 // Puente para Acode <-> Termux.
 //   ws://127.0.0.1:2087/      LSP: WebSocket <-> stdio de jdtls (anade/quita Content-Length)
 //   ws://127.0.0.1:2087/run   Compilar y ejecutar .java (javac/java, mvn, gradle)

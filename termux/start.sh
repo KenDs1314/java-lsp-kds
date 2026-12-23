@@ -1,5 +1,4 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# Escrito por KDS
 # Uso: bash start.sh   (en Termux)
 set -e
 cd "$(dirname "$0")"

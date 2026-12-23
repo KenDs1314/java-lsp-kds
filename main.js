@@ -1,4 +1,3 @@
-// Escrito por KDS
 (function () {
   var PLUGIN_ID = "com.kds.java.termux.lsp";
   var SERVER_ID = "jdtls-termux";
