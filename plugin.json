@@ -2,7 +2,7 @@
   "id": "com.kds.java.termux.lsp",
   "name": "Java LSP (Termux)",
   "main": "main.js",
-  "version": "0.2.0-beta",
+  "version": "0.2.0",
   "readme": "readme.md",
   "icon": "icon.png",
   "files": [
